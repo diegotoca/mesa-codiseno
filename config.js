@@ -3,6 +3,6 @@
 // No use la clave secret ni la service_role. contacto es opcional: un correo o teléfono que se muestra en Inicio.
 window.MESA_CONFIG = {
   url: 'https://tvhxhzbcqvcsgnszztez.supabase.co',
-  key: 'SU-CLAVE-PUBLICA',
+  key: 'sb_publishable_0vlPn2bMqKM-hM8_YkWWPQ_7DI95M7m',
   contacto: ''
 };
